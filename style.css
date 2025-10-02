@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header-1{
+    width: 100%;
+    height: 113px;
+    background-color: rgb(0,210,198);
+    display: flex;
+    border-bottom: 1px solid white;
+}
+.imagge1 {
+    height: 110px;
+    width: 7%;
+    background-color: rgb(0,210,198);
+}
+.imagge1 img{
+    margin-left: 27px;
+    margin-top: 18px;
+    height: 75px;
+    width: 80%;
+}
+.header-name{
+    height: 110px;
+    width: 22%;
+    align-content: center;
+    margin-left: 794px;
+}
+.header-name ul{
+    display: flex;
+    list-style: none;
+    gap: 13px;
+    font-size: 23px;
+    color: white;
+    font-weight: bold;
+}
+.header-name li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.imagge2{
+    padding-left: 27px;
+    height:100%;
+    width: 15%;
+    align-content: center;
+    cursor:pointer;
+}
+.imagge2 img{
+    max-width: 28px;
+    align-items: center;
+}.first{
+    display: flex;
+    width: 100%;
+    height: 729px;
+}
+.imagge3 img{
+    width:100%;
+    height: 729px;
+
+}
+.text-1{
+    position: absolute;
+    font-family:'korolev-rounded';
+    font-weight:bolder;
+    font-size:29px;
+    color:white;
+    top:55%;
+    right: 50%;
+    padding: left 83px;
+    text-transform: uppercase;
+}
+.btn1{
+    width:30%;
+    height:50px;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 20px;
+    color:white;
+    font-size:medium;
+    cursor: pointer;
+}
+.imagge4 img{
+    width:100%;
+    height:725px;
+}
+.text2{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(10,91,42,0.8);
+    top: 1126px;
+    left:421px;
+    width: 43%;
+    height: 185px;
+    border-radius: 80px;
+    color: white;
+    gap: 10px;
+}
+.btn2{
+    width:28%;
+    height: 41px;
+    background-color: transparent;
+    border:2px solid white;
+    border-radius: 30px;
+    color:white;
+    font-size:medium;
+    cursor: pointer;
+}
+.third{
+    width:100%;
+    height:725px;
+}
+.text3{
+    display:flex;
+    flex-direction: column;
+    position: absolute;
+    align-items:center;
+    justify-content: center;
+    background-color: rgba(10,91,42,0.8);
+    top:1878px;
+    left:480px;
+    width: 43%;
+    height: 185px;
+    border-radius: 80px;
+    color: white;
+    gap: 10px;
+}
+.btn3{
+    width:28%;
+    height:41px;
+    background-color: transparent;
+    border-radius: 30px;
+    color:white;
+    font-size:medium;
+    cursor: pointer;
+}
+.five{
+    width: 100%;
+    height: 500px;
+     background-color: #3e3e3e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+.five li{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    float: right;
+    padding: 10px;
+    color: white;
+}
+    
